@@ -1,16 +1,31 @@
-## Hi there 👋
+👋 Hi, I'm Joel P Thomas
+🧠 Senior Frontend Engineer | Angular + Nx Specialist
+I specialize in building scalable enterprise-grade frontend architectures using Angular and Nx monorepos.
 
-<!--
-**dzoelthomas/dzoelthomas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 What I Focus On
+Nx Monorepo Architecture
+Angular Performance Optimization
+Scalable State Management (NgRx)
+Fullstack Systems (Angular + NestJS + GraphQL)
+Real-time Data Visualization (3D, WebGL)
 
-Here are some ideas to get you started:
+🛠 Tech Stack
+Angular, Nx, TypeScript
+NgRx, RxJS
+NestJS, GraphQL
+Tailwind / Material UI
+Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📦 Featured Projects
+🔹 Nx Enterprise Starter (WIP)
+🔹 Orderbook Depth 3D Visualizer
+🔹 Job Aggregator Platform (Upcoming)
+
+🌍 Open Source Contributions
+Contributing to Nx & Angular ecosystem
+Improving developer tooling and architecture patterns
+
+📈 Goals
+Become a top Nx ecosystem contributor
+Build high-quality open source tools for Angular developers
+
